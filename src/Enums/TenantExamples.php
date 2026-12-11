@@ -8,8 +8,6 @@ enum TenantExamples: int
     case TENANT_1 = 1;
     case TENANT_2 = 2;
     case TENANT_3 = 3;
-    case TENANT_4 = 4;
-    case TENANT_5 = 5;
 
     /**
      * @return array<string, mixed>
