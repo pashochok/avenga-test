@@ -25,8 +25,10 @@ final class DocumentValidatorFactory
     {
         $validators = [];
         foreach ($this->rules as $validator => $rule) {
-            $validatorClass = ValidatorNames::from($validator)->getValidator();
-            $validators[] = new ($validatorClass)($rule);
+            $validatorClass = ValidatorNames::tryFrom($validator) ?? throw new \InvalidArgumentException(
+                    sprintf('Unknown validation rule "%s"', $validator)
+                );
+            $validators[] = new ($validatorClass->getValidator())($rule);
         }
         return $validators;
     }

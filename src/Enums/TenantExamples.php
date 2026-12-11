@@ -20,20 +20,13 @@ enum TenantExamples: int
             self::TENANT_1 => [
                 'DocumentSize' => 500,
                 'MetaData' => ['keyword', 'type'],
-                'ProhibitedWord' => ['spam', 'fraud']
+                'ProhibitedWord' => ['fraud', 'fake']
             ],
             self::TENANT_2 => [
                 'DocumentSize' => 1500,
                 'ProhibitedWord' => ['spam']
             ],
             self::TENANT_3 => [
-                'MetaData' => ['keyword'],
-            ],
-            self::TENANT_4 => [
-                'MetaDataWrong' => ['keyword'],
-            ],
-            self::TENANT_5 => [
-                'ProhibitedWord' => ['spam'],
                 'DocSize' => 500,
             ],
         };
